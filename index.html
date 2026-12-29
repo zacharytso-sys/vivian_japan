@@ -30,6 +30,10 @@
   .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;background:var(--gold);color:var(--navy);margin-left:4px;vertical-align:middle}
   .tag.todo{background:#f3d9d3;color:#8a2f1d}
   .tag.tbd{background:#e6e6e6;color:#444}
+  .alert{background:#fff1c2;border:2px solid #d9342b;color:#7a1d14;border-radius:10px;padding:10px 12px;margin:12px 14px;font-size:14px;font-weight:600}
+  .alert b{color:#d9342b}
+  .body .urgent{color:#d9342b;font-weight:700}
+  .tag.warn{background:#d9342b;color:#fff}
   a.map{display:inline-block;margin-top:4px;font-size:13px;color:var(--navy2);text-decoration:underline;text-decoration-color:var(--gold)}
   .done .body{color:var(--done)}
   .done .body strong{text-decoration:line-through}
@@ -52,6 +56,7 @@
 <nav>
   <a href="#stay">住宿</a>
   <a href="#d1">1/2</a>
+  <a href="#car">租還車</a>
   <a href="#d2">1/3</a>
   <a href="#d3">1/4–6</a>
   <a href="#d4">1/7</a>
@@ -95,25 +100,50 @@
 
 <section class="day" id="d1">
   <h2>1/2（一）去程 → 山形<small>Day 1</small></h2>
+  <div class="alert">⚠️ 當天時間緊湊：<b>15:30 前</b>要完成取車櫃檯、<b>16:00</b>開車出發、<b>18:25 前</b>必須離開飯店，<b>18:45 晚餐請勿遲到</b>。若班機延誤，請先聯絡餐廳。</div>
   <div class="item"><input type="checkbox" data-k="d1-1">
     <div class="time">14:25</div>
     <div class="body"><strong>仙台機場降落</strong></div></div>
   <div class="item"><input type="checkbox" data-k="d1-2">
-    <div class="time">15:00</div>
-    <div class="body"><strong>TOYOTA 租車取車</strong><span class="tag">已訂</span></div></div>
+    <div class="time urgent">15:00</div>
+    <div class="body"><strong>TOYOTA 租車取車</strong><span class="tag">已訂</span><span class="tag warn">務必準時</span></div></div>
   <div class="item"><input type="checkbox" data-k="d1-3">
-    <div class="time">約 17:30</div>
-    <div class="body"><strong>抵達山形格蘭飯店 Check-in</strong><span class="note">原定 16:00，仙台到山形車程約 1.5–2 小時，建議調整</span>
+    <div class="time urgent">約 17:30</div>
+    <div class="body"><strong>抵達山形格蘭飯店 Check-in</strong><span class="tag warn">時間緊</span><span class="note">原定 16:00，仙台到山形車程約 1.5–2 小時，建議調整</span>
       <br><a class="map" href="https://www.google.com/maps/place/?q=place_id:ChIJd9szIgS2i18RPdTKZKV_I6M" target="_blank">Google 地圖</a></div></div>
   <div class="item"><input type="checkbox" data-k="d1-4">
-    <div class="time">18:45</div>
-    <div class="body"><strong>米澤牛 登起波 山形店</strong><span class="tag">已預約</span>
+    <div class="time urgent">18:45</div>
+    <div class="body"><strong>米澤牛 登起波 山形店</strong><span class="tag">已預約</span><span class="tag warn">請勿遲到・18:25 離開飯店</span>
       <span class="note">Check-in 後步行約 16 分鐘</span><br>
       <a class="map" href="https://maps.app.goo.gl/UMe3nHQZmTgJY78x7?g_st=ic" target="_blank">Google 地圖</a> ·
       <a class="map" href="https://www.tablecheck.com/zh-TW/reservation/PVAT79" target="_blank">訂位頁</a></div></div>
   <div class="item"><input type="checkbox" data-k="d1-5">
     <div class="time">晚上</div>
     <div class="body"><strong>吃飽休息、散步逛街</strong></div></div>
+</section>
+
+<section class="day" id="car">
+  <h2>仙台機場租還車攻略<small>1/2 取車</small></h2>
+  <div class="item"><input type="checkbox" data-k="c-1">
+    <div class="time">14:25–15:15</div>
+    <div class="body"><strong>下機、入境審查、提領行李與海關</strong><span class="note">依航班量可能增減 15–30 分鐘</span></div></div>
+  <div class="item"><input type="checkbox" data-k="c-2">
+    <div class="time">15:15–15:30</div>
+    <div class="body"><strong>航廈 1 樓櫃檯報到，搭免費接駁車</strong><span class="note">1 號出入口出來左手邊上車，車程 5–10 分鐘</span></div></div>
+  <div class="item"><input type="checkbox" data-k="c-3">
+    <div class="time">15:30–16:00</div>
+    <div class="body"><strong>TOYOTA 門市驗車、簽約、裝載行李</strong>
+      <span class="note">務必確認雪胎（スタッドレス）、車機導航與 ETC 卡</span><br>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=Toyota+Rent+a+Car+Sendai+Airport+Shop&query_place_id=ChIJd-NDhUIiil8RMnE2PASf86o" target="_blank">TOYOTA 仙台機場店</a></div></div>
+  <div class="item"><input type="checkbox" data-k="c-4">
+    <div class="time">16:00–17:15</div>
+    <div class="body"><strong>自駕前往山形格蘭飯店</strong>
+      <span class="note">約 68.2 公里，車程約 1 小時 9 分；冬季日落早，建議預留 15 分鐘雪地緩衝</span><br>
+      <a class="map" href="https://www.google.com/maps/dir/?api=1&origin=Toyota+Rent+a+Car+Sendai+Airport+Shop&origin_place_id=ChIJd-NDhUIiil8RMnE2PASf86o&destination=Yamagata+Grand+Hotel&destination_place_id=ChIJd9szIgS2i18RPdTKZKV_I6M&travelmode=driving" target="_blank">自駕導航路線</a></div></div>
+  <div class="item">
+    <div class="body"><strong>冬季自駕提醒</strong>
+      <span class="note">16:00 出發後不久天黑；山形自動車道穿越奧羽山脈路段（如笹谷隧道周邊）冬季易降雪、結冰、視線差。剛取車又要適應右駕，請放慢車速、拉長跟車距離。</span><br>
+      <span class="note">沿途可在高速公路休息站稍作活動；飯店若行李多，可先在門口卸行李再停車。</span></div></div>
 </section>
 
 <section class="day" id="d2">
